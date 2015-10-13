@@ -2,7 +2,7 @@ A problems that indicates a syntactically correct, yet semantically illegal requ
 
 ```yaml
 {
-    "type": "https://docs.pennybags.zalan.do/problems/constraint-violation",
+    "type": "https://github.com/zalando/problem/wiki/constraint-violation",
     "title": "Constraint Violation",
     "status": 422,
     "violations": [
